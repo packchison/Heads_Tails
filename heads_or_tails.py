@@ -1,4 +1,6 @@
 import random
+name = input("Who are you? > ")
+print(f"Hello, {name}!")
 heads = 0
 tails = 0
 print("Tossing a coin...")
